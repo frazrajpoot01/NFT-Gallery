@@ -1,0 +1,230 @@
+.filters {
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 32px;
+  box-shadow: 0 1px 8px rgba(0, 0, 0, 0.04);
+}
+
+.filters__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.filters__title {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #111;
+  margin: 0;
+}
+
+.filters__toggle {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: #666;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.filters__toggle:hover {
+  color: #111;
+}
+
+.filters__body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.filters__body--expanded {
+  grid-template-columns: 1fr 1fr;
+}
+
+.filters__group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.filters__label {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #999;
+}
+
+/* Sort tabs */
+.filters__sort-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.filters__sort-tab {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1.5px solid #e0e0e0;
+  background: transparent;
+  color: #555;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.filters__sort-tab:hover {
+  border-color: #111;
+  color: #111;
+}
+
+.filters__sort-tab--active {
+  background: #111;
+  border-color: #111;
+  color: #fff;
+}
+
+/* Chips */
+.filters__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.filters__chip {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 5px 12px;
+  border-radius: 100px;
+  border: 1.5px solid #e0e0e0;
+  background: transparent;
+  color: #555;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.filters__chip:hover {
+  border-color: #111;
+  color: #111;
+}
+
+.filters__chip--active {
+  background: #111;
+  border-color: #111;
+  color: #fff;
+}
+
+/* Price range */
+.filters__price-range {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.filters__price-input-wrap {
+  position: relative;
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.filters__price-prefix {
+  position: absolute;
+  left: 10px;
+  font-size: 12px;
+  color: #999;
+  pointer-events: none;
+}
+
+.filters__price-input {
+  width: 100%;
+  padding: 8px 10px 8px 30px;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s;
+  background: #fff;
+  color: #111;
+}
+
+.filters__price-input:focus {
+  border-color: #111;
+}
+
+.filters__price-input::placeholder {
+  color: #bbb;
+}
+
+.filters__price-sep {
+  color: #bbb;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+/* Actions */
+.filters__actions {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+  grid-column: 1 / -1;
+  justify-content: flex-end;
+  padding-top: 4px;
+}
+
+.filters__btn {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 9px 20px;
+  border-radius: 10px;
+  border: 1.5px solid transparent;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filters__btn--reset {
+  background: transparent;
+  border-color: #ddd;
+  color: #555;
+}
+
+.filters__btn--reset:hover {
+  border-color: #999;
+  color: #111;
+}
+
+.filters__btn--apply {
+  background: #111;
+  color: #fff;
+  border-color: #111;
+}
+
+.filters__btn--apply:hover {
+  background: #333;
+}
+
+@media (max-width: 768px) {
+  .filters__body {
+    grid-template-columns: 1fr;
+  }
+
+  .filters__actions {
+    grid-column: 1 / -1;
+  }
+}
